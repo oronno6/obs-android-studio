@@ -1,8 +1,6 @@
 #!/bin/sh
 set -e
-APP_NAME="gradlew"
 APP_HOME=$(pwd -P)
-
 GRADLE_VERSION="8.7"
 GRADLE_DIST_URL="https://services.gradle.org/distributions/gradle-${GRADLE_VERSION}-bin.zip"
 CACHE_DIR="${HOME}/.gradle/wrapper/dists/gradle-${GRADLE_VERSION}-bin"
